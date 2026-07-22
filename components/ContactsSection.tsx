@@ -1,6 +1,6 @@
 "use client";
 
-import { Phone, Send, Heart } from "lucide-react";
+import { Phone, Send, Camera } from "lucide-react";
 import { useLanguage } from "@/contexts/LanguageContext";
 import { CONTACTS } from "@/lib/contacts";
 import { AnimatedSection } from "./AnimatedSection";
@@ -37,7 +37,7 @@ export function ContactsSection() {
             rel="noopener noreferrer"
             className="flex min-h-[64px] flex-1 items-center justify-center gap-3 rounded-2xl border border-white/20 bg-white/10 p-4 font-semibold text-blue-950 backdrop-blur-xl transition-transform hover:scale-[1.03] hover:border-blue-300/40 sm:p-6"
           >
-            <Heart className="h-5 w-5 text-blue-600" aria-hidden="true" />
+            <Camera className="h-5 w-5 text-blue-600" aria-hidden="true" />
             {t.cta.instagram}
           </a>
         </div>
