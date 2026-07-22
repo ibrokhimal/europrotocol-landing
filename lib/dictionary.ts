@@ -26,6 +26,7 @@ export interface Dictionary {
   hero: {
     badge1: string;
     badge2: string;
+    live: string;
     h1a: string;
     h1b: string;
     sub: string;
@@ -70,6 +71,7 @@ const uz: Dictionary = {
   hero: {
     badge1: "24/7",
     badge2: "Toshkent",
+    live: "Onlayn",
     h1a: "Yevroprotokol",
     h1b: "15 daqiqada yetib boramiz.",
     sub: "Yo'llarda vaqt yo'qotmang. Tezkor va rasmiy yechim",
@@ -183,6 +185,7 @@ const ru: Dictionary = {
   hero: {
     badge1: "24/7",
     badge2: "Ташкент",
+    live: "Онлайн",
     h1a: "Европротокол",
     h1b: "Приедем за 15 минут.",
     sub: "Не теряйте время на дорогах. Быстрое и официальное решение",
