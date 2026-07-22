@@ -105,9 +105,10 @@ describe("useReducedMotion", () => {
     const { unmount } = render(<Probe />);
 
     expect(addListenerSpy).toHaveBeenCalledWith("change", expect.any(Function));
+    const [, registeredHandler] = addListenerSpy!.mock.calls[0];
 
     unmount();
 
-    expect(removeListenerSpy).toHaveBeenCalledWith("change", expect.any(Function));
+    expect(removeListenerSpy).toHaveBeenCalledWith("change", registeredHandler);
   });
 });
