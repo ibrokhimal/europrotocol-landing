@@ -1,0 +1,10 @@
+{
+	"$schema": "node_modules/wrangler/config-schema.json",
+	// Static site — no Worker script needed, Next.js builds via `output: "export"`
+	"name": "europrotocol-landing",
+	"compatibility_date": "2026-07-23",
+	"assets": {
+		"directory": "./out",
+		"not_found_handling": "404-page"
+	}
+}
