@@ -1694,7 +1694,7 @@ export function ContactsSection() {
         <div className="mt-8 flex flex-col gap-4 sm:flex-row sm:justify-center">
           <a
             href={CONTACTS.phoneHref}
-            className="flex min-h-[64px] flex-1 items-center justify-center gap-3 rounded-2xl border border-white/20 bg-white/10 p-4 font-semibold text-blue-950 backdrop-blur-xl transition-transform hover:scale-[1.03] hover:border-blue-300/40 sm:p-6"
+            className="flex min-h-[64px] flex-1 items-center justify-center gap-3 rounded-2xl border border-white/20 bg-white/10 p-4 font-semibold text-blue-950 backdrop-blur-xl shadow-lg shadow-blue-900/5 transition-transform hover:scale-[1.03] hover:border-blue-300/40 hover:shadow-blue-400/20 sm:p-6"
           >
             <Phone className="h-5 w-5 text-blue-600" aria-hidden="true" />
             {t.cta.call}
@@ -1703,7 +1703,7 @@ export function ContactsSection() {
             href={CONTACTS.telegramHref}
             target="_blank"
             rel="noopener noreferrer"
-            className="flex min-h-[64px] flex-1 items-center justify-center gap-3 rounded-2xl border border-white/20 bg-white/10 p-4 font-semibold text-blue-950 backdrop-blur-xl transition-transform hover:scale-[1.03] hover:border-blue-300/40 sm:p-6"
+            className="flex min-h-[64px] flex-1 items-center justify-center gap-3 rounded-2xl border border-white/20 bg-white/10 p-4 font-semibold text-blue-950 backdrop-blur-xl shadow-lg shadow-blue-900/5 transition-transform hover:scale-[1.03] hover:border-blue-300/40 hover:shadow-blue-400/20 sm:p-6"
           >
             <Send className="h-5 w-5 text-blue-600" aria-hidden="true" />
             {t.cta.telegram}
@@ -1712,7 +1712,7 @@ export function ContactsSection() {
             href={CONTACTS.instagramHref}
             target="_blank"
             rel="noopener noreferrer"
-            className="flex min-h-[64px] flex-1 items-center justify-center gap-3 rounded-2xl border border-white/20 bg-white/10 p-4 font-semibold text-blue-950 backdrop-blur-xl transition-transform hover:scale-[1.03] hover:border-blue-300/40 sm:p-6"
+            className="flex min-h-[64px] flex-1 items-center justify-center gap-3 rounded-2xl border border-white/20 bg-white/10 p-4 font-semibold text-blue-950 backdrop-blur-xl shadow-lg shadow-blue-900/5 transition-transform hover:scale-[1.03] hover:border-blue-300/40 hover:shadow-blue-400/20 sm:p-6"
           >
             <Camera className="h-5 w-5 text-blue-600" aria-hidden="true" />
             {t.cta.instagram}
