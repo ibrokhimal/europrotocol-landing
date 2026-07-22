@@ -1672,10 +1672,12 @@ Expected: FAIL — `Cannot find module './ContactsSection'`.
 
 - [ ] **Step 3: Write `components/ContactsSection.tsx`**
 
+Note: the installed `lucide-react` version (Task 1's scaffold resolved `^1.25.0`) dropped brand/logo icons entirely, including `Instagram` — verify with `node -e "console.log('Instagram' in require('lucide-react'))"` before assuming it exists. Use `Camera` instead (the standard semantic stand-in for Instagram when a brand icon isn't available — not `Heart` or another unrelated icon, which would confuse users clicking what they expect to be a photo-sharing link).
+
 ```tsx
 "use client";
 
-import { Phone, Send, Instagram } from "lucide-react";
+import { Phone, Send, Camera } from "lucide-react";
 import { useLanguage } from "@/contexts/LanguageContext";
 import { CONTACTS } from "@/lib/contacts";
 import { AnimatedSection } from "./AnimatedSection";
@@ -1712,7 +1714,7 @@ export function ContactsSection() {
             rel="noopener noreferrer"
             className="flex min-h-[64px] flex-1 items-center justify-center gap-3 rounded-2xl border border-white/20 bg-white/10 p-4 font-semibold text-blue-950 backdrop-blur-xl transition-transform hover:scale-[1.03] hover:border-blue-300/40 sm:p-6"
           >
-            <Instagram className="h-5 w-5 text-blue-600" aria-hidden="true" />
+            <Camera className="h-5 w-5 text-blue-600" aria-hidden="true" />
             {t.cta.instagram}
           </a>
         </div>
