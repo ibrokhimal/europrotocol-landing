@@ -36,7 +36,7 @@ UZ:
 6. Har ikkala avtomobil egasining fuqarolik javobgarligi (OSAGO) DYHgacha sug'urtalangan
 7. Moddiy zarar belgilangan qonuniy miqdordan oshmagan
 
-Warning: **Diqqat:** Yuqoridagi shartlardan biri bajarilmasa — yevroprotokol qo'llab bo'lmaydi. Bunday hollarda yo'l harakati xodimlarini (GAYI) chaqirish shart.
+Warning: **Diqqat:** Yuqoridagi shartlardan biri bajarilmasa — yevroprotokol qo'llab bo'lmaydi. Bunday hollarda yo'l harakati xodimlarini (GAI) chaqirish shart.
 
 RU:
 1. Водители, участвовавшие в ДТП, не находятся в состоянии опьянения

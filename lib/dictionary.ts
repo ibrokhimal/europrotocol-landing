@@ -72,7 +72,7 @@ const uz: Dictionary = {
     badge2: "Toshkent",
     h1a: "Yevroprotokol",
     h1b: "15 daqiqada yetib boramiz.",
-    sub: "Vaqtingizni va Sog'ligingizni asrang",
+    sub: "Yo'llarda vaqt yo'qotmang. Tezkor va rasmiy yechim",
     cta: "Qanday ishlaydi?",
   },
   services: {
@@ -131,7 +131,7 @@ const uz: Dictionary = {
     ],
     warningBold: "Diqqat:",
     warning:
-      "Yuqoridagi shartlardan biri bajarilmasa — yevroprotokol qo'llab bo'lmaydi. Bunday hollarda yo'l harakati xodimlarini (GAYI) chaqirish shart.",
+      "Yuqoridagi shartlardan biri bajarilmasa — yevroprotokol qo'llab bo'lmaydi. Bunday hollarda yo'l harakati xodimlarini (GAI) chaqirish shart.",
   },
   faq: {
     heading: "Ko'p So'raladigan Savollar",
@@ -139,7 +139,7 @@ const uz: Dictionary = {
       {
         question: "Yevroprotokol nima?",
         answer:
-          "Yevroprotokol yo'l-transport hodisalarini hujjatlashtirishning soddalashtirilgan tartibi bo'lib, unda haydovchilar yo'l harakati xodimlarining (GAYI) ishtirokisiz mustaqil ravishda maxsus baxtsiz hodisa bayonnomasini to'ldiradilar. Ushbu tizim O'zbekistonda 2021-yil 25-noyabrda joriy etilgan.",
+          "Yevroprotokol yo'l-transport hodisalarini hujjatlashtirishning soddalashtirilgan tartibi bo'lib, unda haydovchilar yo'l harakati xodimlarining (GAI) ishtirokisiz mustaqil ravishda maxsus baxtsiz hodisa bayonnomasini to'ldiradilar. Ushbu tizim O'zbekistonda 2021-yil 25-noyabrda joriy etilgan.",
       },
       {
         question: "Yevroprotokol qachon qo'llaniladi?",
@@ -185,7 +185,7 @@ const ru: Dictionary = {
     badge2: "Ташкент",
     h1a: "Европротокол",
     h1b: "Приедем за 15 минут.",
-    sub: "Сберегите своё время и здоровье",
+    sub: "Не теряйте время на дорогах. Быстрое и официальное решение",
     cta: "Как работает?",
   },
   services: {

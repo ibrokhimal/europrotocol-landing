@@ -1,8 +1,11 @@
 import { CONTACTS } from "./contacts";
 
 describe("CONTACTS", () => {
-  it("exposes a tel: href for the phone", () => {
-    expect(CONTACTS.phoneHref.startsWith("tel:+")).toBe(true);
+  it("exposes tel: hrefs for both phone numbers", () => {
+    expect(CONTACTS.phones).toHaveLength(2);
+    for (const phone of CONTACTS.phones) {
+      expect(phone.href.startsWith("tel:+")).toBe(true);
+    }
   });
 
   it("exposes a t.me href for telegram", () => {
@@ -10,6 +13,6 @@ describe("CONTACTS", () => {
   });
 
   it("exposes an instagram.com href for instagram", () => {
-    expect(CONTACTS.instagramHref.startsWith("https://instagram.com/")).toBe(true);
+    expect(CONTACTS.instagramHref).toMatch(/^https:\/\/(www\.)?instagram\.com\//);
   });
 });
