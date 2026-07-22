@@ -13,6 +13,10 @@ function Consumer() {
 }
 
 describe("LanguageProvider / useLanguage", () => {
+  beforeEach(() => {
+    window.localStorage.clear();
+  });
+
   it("defaults to uz when no initialLang and no stored value", () => {
     render(
       <LanguageProvider>
